@@ -29,6 +29,12 @@
         app:title="@string/set_music_player_name" />
 
     <SwitchPreferenceCompat
+        app:defaultValue="false"
+        app:key="@string/set_key_mono_icon"
+        app:summary="@string/set_mono_icon_desc"
+        app:title="@string/set_mono_icon" />
+
+    <SwitchPreferenceCompat
         app:defaultValue="true"
         app:key="@string/set_key_round_mode"
         app:summary="@string/set_round_mode_desc"

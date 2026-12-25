@@ -21,24 +21,48 @@ package org.oxycblt.auxio.ui
 import android.content.ComponentName
 import android.content.Context
 import android.content.pm.PackageManager
+import androidx.preference.PreferenceManager
 
 object LauncherName {
-    fun apply(context: Context, useMusicPlayerName: Boolean) {
+    fun apply(context: Context, useMusicPlayerName: Boolean, useMonoIcon: Boolean) {
+
         val pm = context.packageManager
-        val default = ComponentName(context, "org.oxycblt.auxio.LauncherDefault")
-        val musicPlayer = ComponentName(context, "org.oxycblt.auxio.LauncherMusicPlayer")
 
-        val (on, off) = if (useMusicPlayerName) musicPlayer to default else default to musicPlayer
+        val wanted =
+            when {
+                useMusicPlayerName && useMonoIcon -> "LauncherMusicPlayerMono"
+                useMusicPlayerName -> "LauncherMusicPlayer"
+                useMonoIcon -> "LauncherDefaultMono"
+                else -> "LauncherDefault"
+            }
 
+        val doors =
+            listOf(
+                "LauncherDefault",
+                "LauncherMusicPlayer",
+                "LauncherDefaultMono",
+                "LauncherMusicPlayerMono",
+            )
+
+        // Switch the wanted door on first so the app never has no door at all.
         pm.setComponentEnabledSetting(
-            on,
+            ComponentName(context, "org.oxycblt.auxio.$wanted"),
             PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
             PackageManager.DONT_KILL_APP,
         )
-        pm.setComponentEnabledSetting(
-            off,
-            PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
-            PackageManager.DONT_KILL_APP,
-        )
+
+        for (door in doors) {
+            if (door != wanted) {
+                pm.setComponentEnabledSetting(
+                    ComponentName(context, "org.oxycblt.auxio.$door"),
+                    PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                    PackageManager.DONT_KILL_APP,
+                )
+            }
+        }
     }
+
+    fun saved(context: Context, key: Int): Boolean =
+        PreferenceManager.getDefaultSharedPreferences(context)
+            .getBoolean(context.getString(key), false)
 }

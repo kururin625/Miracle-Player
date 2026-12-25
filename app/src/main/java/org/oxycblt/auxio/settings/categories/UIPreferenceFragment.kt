@@ -79,7 +79,26 @@ class UIPreferenceFragment : BasePreferenceFragment(R.xml.preferences_ui) {
                 L.d("Configuring music player name setting")
                 preference.onPreferenceChangeListener =
                     Preference.OnPreferenceChangeListener { _, value ->
-                        LauncherName.apply(requireContext(), value as Boolean)
+                        LauncherName.apply(
+                            requireContext(),
+                            value as Boolean,
+                            LauncherName.saved(requireContext(), R.string.set_key_mono_icon),
+                        )
+                        true
+                    }
+            }
+            getString(R.string.set_key_mono_icon) -> {
+                L.d("Configuring monochrome icon setting")
+                preference.onPreferenceChangeListener =
+                    Preference.OnPreferenceChangeListener { _, value ->
+                        LauncherName.apply(
+                            requireContext(),
+                            LauncherName.saved(
+                                requireContext(),
+                                R.string.set_key_music_player_name,
+                            ),
+                            value as Boolean,
+                        )
                         true
                     }
             }

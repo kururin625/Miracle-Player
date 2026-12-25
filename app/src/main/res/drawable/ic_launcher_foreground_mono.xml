@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Miracolet icon by kururin625: SIFAC Launcher note shape, black-and-white variant -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M46.13,68.11 L46.13,54.62"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.83"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M46.13,54.62 L46.13,41.09"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M71.42,63.51 L71.42,50.31"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.83"
+        android:strokeLineCap="butt"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M71.42,50.31 L71.42,37.07"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M31.31,68.11 A8.37,6.44 0 1,0 48.04,68.11 A8.37,6.44 0 1,0 31.31,68.11 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M56.6,63.51 A8.37,6.44 0 1,0 73.34,63.51 A8.37,6.44 0 1,0 56.6,63.51 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M45.75,38.55 L71.8,34.41 L71.8,39.62 L45.75,43.76 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.07"
+        android:strokeLineJoin="round" />
+</vector>

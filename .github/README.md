@@ -35,8 +35,8 @@ can be installed right next to Auxio.
   - **No playing at 0% volume sub-option**
 - **Custom playlist icons**
 - **Folder browser with search**
-- **Optional black and white icon to fit GrapheneOS aesthetic**
-- **Option to rename app to "Music Player" on the home screen and app drawer.**
+- ~~**Optional black and white icon to fit GrapheneOS aesthetic**~~ ✓
+- ~~**Option to rename app to "Music Player" on the home screen and app drawer.**~~ ✓
 - **More home screen widgets**
 
 <a name="getting-it"></a>
