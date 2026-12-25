@@ -25,11 +25,11 @@ import javax.inject.Inject
 import org.oxycblt.auxio.R
 import org.oxycblt.auxio.settings.BasePreferenceFragment
 import org.oxycblt.auxio.settings.ui.WrappedDialogPreference
+import org.oxycblt.auxio.ui.LauncherName
 import org.oxycblt.auxio.ui.UISettings
 import org.oxycblt.auxio.util.isNight
 import org.oxycblt.auxio.util.navigateSafe
 import timber.log.Timber as L
-import org.oxycblt.auxio.ui.LauncherName
 
 /**
  * Display preferences.
@@ -80,7 +80,7 @@ class UIPreferenceFragment : BasePreferenceFragment(R.xml.preferences_ui) {
                 preference.onPreferenceChangeListener =
                     Preference.OnPreferenceChangeListener { _, value ->
                         LauncherName.apply(requireContext(), value as Boolean)
-                            true
+                        true
                     }
             }
         }
