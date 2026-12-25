@@ -1,14 +1,10 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp"
-    android:height="24dp"
-    android:tint="@android:color/white"
-    android:viewportWidth="24"
-    android:viewportHeight="24">
-    <path
-        android:fillColor="@android:color/transparent"
-        android:pathData="M13 4l4 4m-4-4v13m0 0l-3 3-3-3 3-3"
-        android:strokeWidth="2"
-        android:strokeColor="@android:color/white"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round" />
+<!--  Miracolet icon by kururin625: SIFAC Launcher note shape, Auxio-style tonal steps  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:tint="@android:color/white" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="@android:color/transparent" android:pathData="M9.06,18.84 L9.06,12.42" android:strokeColor="#FFFFFF" android:strokeWidth="1.82" android:strokeLineCap="butt" android:strokeLineJoin="round"/>
+    <path android:fillColor="@android:color/transparent" android:pathData="M9.06,12.42 L9.06,5.98" android:strokeColor="#FFFFFF" android:strokeWidth="1.82" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="@android:color/transparent" android:pathData="M21.11,16.65 L21.11,10.37" android:strokeColor="#FFFFFF" android:strokeWidth="1.82" android:strokeLineCap="butt" android:strokeLineJoin="round"/>
+    <path android:fillColor="@android:color/transparent" android:pathData="M21.11,10.37 L21.11,4.06" android:strokeColor="#FFFFFF" android:strokeWidth="1.82" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M2,18.84 A3.99,3.07 0 1,0 9.97,18.84 A3.99,3.07 0 1,0 2,18.84 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M14.05,16.65 A3.99,3.07 0 1,0 22.02,16.65 A3.99,3.07 0 1,0 14.05,16.65 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M8.88,4.77 L21.29,2.79 L21.29,5.28 L8.88,7.25 Z" android:strokeColor="#FFFFFF" android:strokeWidth="1.46" android:strokeLineJoin="round"/>
 </vector>
