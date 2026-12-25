@@ -72,6 +72,7 @@ class AboutFragment : ViewBindingFragment<FragmentAboutBinding>() {
         binding.aboutLicenses.setOnClickListener { requireContext().openInBrowser(LINK_LICENSES) }
         binding.aboutProfile.setOnClickListener { requireContext().openInBrowser(LINK_PROFILE) }
         binding.aboutDonate.setOnClickListener { requireContext().openInBrowser(LINK_DONATE) }
+        binding.aboutBasedOn.setOnClickListener { requireContext().openInBrowser(LINK_AUXIO) }
         binding.aboutFeedbackGithub.setOnClickListener {
             requireContext().openInBrowser(LINK_NEW_ISSUE)
         }
@@ -122,13 +123,14 @@ class AboutFragment : ViewBindingFragment<FragmentAboutBinding>() {
     }
 
     private companion object {
-        const val LINK_SOURCE = "https://github.com/OxygenCobalt/Auxio"
+        const val LINK_SOURCE = "https://github.com/kururin625/Miracle-Player"
         const val LINK_WIKI = "$LINK_SOURCE/wiki"
-        const val LINK_LICENSES = "$LINK_WIKI/Licenses"
+        const val LINK_LICENSES = "https://github.com/OxygenCobalt/Auxio/wiki/Licenses"
         const val LINK_NEW_ISSUE = "$LINK_SOURCE/issues/new"
-        const val LINK_PROFILE = "https://github.com/OxygenCobalt"
+        const val LINK_PROFILE = "https://github.com/kururin625"
         const val LINK_BKKELLYH = "https://github.com/bkkellyh"
         const val LINK_GRUNTSTUMPER = "https://github.com/gruntstumper"
-        const val LINK_DONATE = "https://github.com/sponsors/OxygenCobalt"
+        const val LINK_DONATE = "https://github.com/kururin625/Miracle-Player#donations"
+        const val LINK_AUXIO = "https://github.com/OxygenCobalt/Auxio/"
     }
 }

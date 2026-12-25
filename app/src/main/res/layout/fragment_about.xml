@@ -45,9 +45,9 @@
                     android:layout_height="match_parent"
                     android:paddingBottom="@dimen/spacing_tiny">
 
-                    <ImageView
+                    <com.google.android.material.imageview.ShapeableImageView
                         android:id="@+id/about_auxio_icon"
-                        style="@style/Widget.Auxio.Image.Small"
+                        style="@style/Widget.Auxio.Image.Small.Circular"
                         android:layout_marginTop="@dimen/spacing_medium"
                         android:contentDescription="@string/desc_auxio_icon"
                         android:src="@mipmap/ic_launcher"
@@ -68,6 +68,7 @@
                         app:layout_constraintStart_toEndOf="@+id/about_auxio_icon"
                         app:layout_constraintTop_toTopOf="@+id/about_auxio_icon" />
 
+
                     <TextView
                         android:id="@+id/about_desc"
                         android:layout_width="match_parent"
@@ -76,12 +77,12 @@
                         android:gravity="center"
                         android:paddingStart="@dimen/spacing_medium"
                         android:paddingEnd="@dimen/spacing_medium"
-                        android:text="@string/info_app_desc"
+                        android:text="@string/info_miracle_desc"
                         android:textAppearance="?attr/textAppearanceBodyLarge"
                         app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0.0"
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toBottomOf="@+id/about_auxio_icon" />
-
 
                     <ImageView
                         android:id="@+id/about_version_icon"
@@ -131,6 +132,7 @@
 
                     <TextView
                         android:id="@+id/about_wiki"
+                        android:visibility="gone"
                         style="@style/Widget.Auxio.TextView.Icon.Clickable"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -176,12 +178,14 @@
                         app:layout_constraintEnd_toEndOf="parent"
                         app:layout_constraintStart_toStartOf="parent" />
 
+
+
                     <TextView
                         android:id="@+id/about_profile"
                         style="@style/Widget.Auxio.TextView.Icon.Clickable"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="@string/lbl_author_name"
+                        android:text="@string/lbl_miracle_author_name"
                         app:drawableStartCompat="@drawable/ic_person_24"
                         app:drawableTint="?attr/colorControlNormal"
                         app:layout_constraintEnd_toEndOf="parent"
@@ -200,6 +204,18 @@
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toBottomOf="@+id/about_licenses" />
 
+                    <TextView
+                        android:id="@+id/about_based_on"
+                        style="@style/Widget.Auxio.TextView.Icon.Clickable"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lbl_based_on_auxio"
+                        app:drawableStartCompat="@drawable/ic_auxio_logo_24"
+                        app:drawableTint="?attr/colorControlNormal"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/about_licenses" />
+
                 </LinearLayout>
 
             </com.google.android.material.card.MaterialCardView>
@@ -209,7 +225,8 @@
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/spacing_medium">
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:visibility="gone">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -298,6 +315,7 @@
 
                     <TextView
                         android:id="@+id/about_feedback_email"
+                        android:visibility="gone"
                         style="@style/Widget.Auxio.TextView.Icon.Clickable"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"

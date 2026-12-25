@@ -8,4 +8,8 @@
     <string name="set_key_mono_icon" translatable="false">KEY_MONO_ICON</string>
     <string name="set_mono_icon">Monochrome icon</string>
     <string name="set_mono_icon_desc">Use a black and white icon</string>
+
+    <string name="info_miracle_desc">A cozy local music player for Android.</string>
+    <string name="lbl_miracle_author_name" translatable="false">Kururin625</string>
+    <string name="lbl_based_on_auxio">Based on Auxio by Alexander Capehart</string>
 </resources>
