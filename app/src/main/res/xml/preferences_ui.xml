@@ -23,6 +23,12 @@
         app:title="@string/set_black_mode" />
 
     <SwitchPreferenceCompat
+        app:defaultValue="false"
+        app:key="@string/set_key_music_player_name"
+        app:summary="@string/set_music_player_name_desc"
+        app:title="@string/set_music_player_name" />
+
+    <SwitchPreferenceCompat
         app:defaultValue="true"
         app:key="@string/set_key_round_mode"
         app:summary="@string/set_round_mode_desc"

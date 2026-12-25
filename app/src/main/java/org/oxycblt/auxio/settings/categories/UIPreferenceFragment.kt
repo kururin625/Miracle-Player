@@ -29,6 +29,7 @@ import org.oxycblt.auxio.ui.UISettings
 import org.oxycblt.auxio.util.isNight
 import org.oxycblt.auxio.util.navigateSafe
 import timber.log.Timber as L
+import org.oxycblt.auxio.ui.LauncherName
 
 /**
  * Display preferences.
@@ -72,6 +73,14 @@ class UIPreferenceFragment : BasePreferenceFragment(R.xml.preferences_ui) {
                         }
 
                         true
+                    }
+            }
+            getString(R.string.set_key_music_player_name) -> {
+                L.d("Configuring music player name setting")
+                preference.onPreferenceChangeListener =
+                    Preference.OnPreferenceChangeListener { _, value ->
+                        LauncherName.apply(requireContext(), value as Boolean)
+                            true
                     }
             }
         }

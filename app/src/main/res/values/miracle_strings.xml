@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_key_music_player_name" translatable="false">KEY_MUSIC_PLAYER_NAME</string>
+    <string name="set_music_player_name">Show as Music Player</string>
+    <string name="set_music_player_name_desc">Call the app Music Player on the home screen and in the app list.</string>
+    <string name="info_app_name_generic" translatable="false">Music Player</string>
+</resources>
