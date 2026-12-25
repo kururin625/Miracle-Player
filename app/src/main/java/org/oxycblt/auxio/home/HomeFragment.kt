@@ -60,6 +60,7 @@ import org.oxycblt.auxio.music.PlaylistMessage
 import org.oxycblt.auxio.playback.PlaybackDecision
 import org.oxycblt.auxio.playback.PlaybackViewModel
 import org.oxycblt.auxio.ui.FadingToolbarOffsetListener
+import org.oxycblt.auxio.ui.LauncherName
 import org.oxycblt.auxio.util.collect
 import org.oxycblt.auxio.util.collectImmediately
 import org.oxycblt.auxio.util.dampen
@@ -129,6 +130,7 @@ class HomeFragment : SelectionFragment<FragmentHomeBinding>() {
             FadingToolbarOffsetListener(binding.homeToolbar, binding.homeContent),
         )
         binding.homeNormalToolbar.apply {
+            title = LauncherName.appName(requireContext())
             setOnMenuItemClickListener(this@HomeFragment)
             MenuCompat.setGroupDividerEnabled(menu, true)
         }

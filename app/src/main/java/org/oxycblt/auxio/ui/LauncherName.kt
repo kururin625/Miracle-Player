@@ -22,6 +22,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.pm.PackageManager
 import androidx.preference.PreferenceManager
+import org.oxycblt.auxio.R
 
 object LauncherName {
     fun apply(context: Context, useMusicPlayerName: Boolean, useMonoIcon: Boolean) {
@@ -65,4 +66,9 @@ object LauncherName {
     fun saved(context: Context, key: Int): Boolean =
         PreferenceManager.getDefaultSharedPreferences(context)
             .getBoolean(context.getString(key), false)
+
+    fun appName(context: Context): String =
+        if (saved(context, R.string.set_key_music_player_name))
+            context.getString(R.string.info_app_name_generic)
+        else context.getString(R.string.info_app_name)
 }
