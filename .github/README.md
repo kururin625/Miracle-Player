@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="#featyres"><b>Features</b></a> ·
+  <a href="#features"><b>Features</b></a> ·
   <a href="#getting-it"><b>Getting it</b></a> ·
   <a href="#building"><b>Building</b></a> ·
   <a href="#credits"><b>Credits</b></a>
@@ -20,7 +20,7 @@
 
 <a name="features"></a>
 
-## Feautres
+## Features
 
 - Pause at zero volume (and resume when volume goes above 0%) option
   - No playing at 0% volume sub-option
@@ -40,6 +40,7 @@
 ## Getting it
 
 <a href="https://github.com/kururin625/Miracle-Player/releases"><img src="https://raw.githubusercontent.com/machiav3lli/oandbackupx/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80"></a> <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/kururin625/Miracle-Player"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="80"></a>
+When adding it to Obtainium, **turn on "Include prereleases"**. Miracle Player is still in pre-release, and Obtainium will skip it otherwise. You can turn it off once stable releases are available.
 
 
 There are no plans to release Miracle Player on the Google Play Store.
