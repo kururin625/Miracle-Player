@@ -697,7 +697,7 @@ class ExoPlaybackStateHolder(
 
             return ExoPlaybackStateHolder(
                 context,
-                exoPlayer,
+                GuardedPlayer(context, exoPlayer),
                 playbackManager,
                 persistenceRepository,
                 playbackSettings,

@@ -15,11 +15,10 @@
 
     <string name="set_key_volume_pause" translatable="false">KEY_VOLUME_PAUSE</string>
     <string name="set_volume_pause">Pause at zero volume</string>
-    <string name="set_volume_pause_desc">Pause playback when volume hits 0% and resumes when it\'s turned back up</string>
+    <string name="set_volume_pause_desc">Pauses playback when volume hits 0% and resumes when it\'s turned back up</string>
 
     <string name="set_key_volume_block_play" translatable="false">KEY_VOLUME_BLOCK_PLAY</string>
     <string name="set_volume_block_play">Refuse playback at 0% volume</string>
     <string name="set_volume_block_play_desc">Pressing play does nothing while volume is muted</string>
     <string name="msg_volume_muted">Volume is muted</string>
-
 </resources>

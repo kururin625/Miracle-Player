@@ -32,11 +32,11 @@ can be installed right next to Auxio.
 ## Planned features
 
 - ~~**Pause at zero volume (and resume when volume goes above 0%) option**~~ ✓
-  - **No playing at 0% volume sub-option**
+  - ~~**No playing at 0% volume sub-option**~~ ✓
 - **Custom playlist icons**
 - **Folder browser with search**
 - ~~**Optional black and white icon to fit GrapheneOS aesthetic**~~ ✓
-- ~~**Option to rename app to "Music Player" on the home screen and app drawer.**~~ ✓
+- ~~**Option to rename app to "Music Player"**~~ ✓
 - **More home screen widgets**
 
 <a name="getting-it"></a>
@@ -46,7 +46,6 @@ can be installed right next to Auxio.
 Not yet! When the first version is ready, you'll be able to get it from:
 
 - GitHub Releases
-- Third Party F-Droid Repo
 
 There are no plans to release Miracle Player on the Google Play Store.
 
