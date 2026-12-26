@@ -1,6 +1,6 @@
-<p align="center">
-    <a href="https://keepandroidopen.org"><img src="keep-android-open.png" alt="Android is becoming a locked down platform starting in 2027. Click to learn more." width="800"></a>
-</p>
+> [!CAUTION]
+> Google will turn Android into a locked-down platform, restricting your essential freedom to install apps of your choice. Make your voice heard – [**Keep Android Open**](https://keepandroidopen.org/).
+
 
 <h1 align="center">Miracle Player</h1>
 
@@ -12,40 +12,35 @@
 </p>
 
 <p align="center">
-  <a href="#planned"><b>Planned features</b></a> ·
+  <a href="#featyres"><b>Features</b></a> ·
   <a href="#getting-it"><b>Getting it</b></a> ·
-  <a href="#building"><b>Building</b></a>
+  <a href="#building"><b>Building</b></a> ·
+  <a href="#credits"><b>Credits</b></a>
 </p>
 
-## Screenshots
+<a name="features"></a>
 
-Coming soon.
+## Feautres
 
-## Status
-
-Miracle Player is brand new and in early development. There's no release yet.
-Currently, it only has its own name, app ID (`app.kururin.miracleplayer`) and icon. It
-can be installed right next to Auxio.
+- Pause at zero volume (and resume when volume goes above 0%) option
+  - No playing at 0% volume sub-option
+- Optional black and white icon to fit GrapheneOS aesthetic
+- Option to rename app to "Music Player"
 
 <a name="planned"></a>
 
-## Planned features
+### Planned Features
 
-- ~~**Pause at zero volume (and resume when volume goes above 0%) option**~~ ✓
-  - ~~**No playing at 0% volume sub-option**~~ ✓
-- **Custom playlist icons**
-- **Folder browser with search**
-- ~~**Optional black and white icon to fit GrapheneOS aesthetic**~~ ✓
-- ~~**Option to rename app to "Music Player"**~~ ✓
-- **More home screen widgets**
+- Custom playlist icons
+- Folder browser with search
+- More home screen widgets
 
 <a name="getting-it"></a>
 
 ## Getting it
 
-Not yet! When the first version is ready, you'll be able to get it from:
+<a href="https://github.com/kururin625/Miracle-Player/releases"><img src="https://raw.githubusercontent.com/machiav3lli/oandbackupx/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80"></a> <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/kururin625/Miracle-Player"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="80"></a>
 
-- GitHub Releases
 
 There are no plans to release Miracle Player on the Google Play Store.
 
@@ -65,6 +60,8 @@ Android Studio, and `cmake`, `ninja` and `make` from your package manager.
 4. Build TagLib once before the first sync:
    `./gradlew :musikr:assembleTaglib`
 5. Sync, then Run.
+
+<a name="credits"></a>
 
 ## Credits and license
 
