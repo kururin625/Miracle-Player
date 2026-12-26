@@ -31,7 +31,7 @@ can be installed right next to Auxio.
 
 ## Planned features
 
-- **Pause at zero volume (and resume when volume goes above 0%) option**
+- ~~**Pause at zero volume (and resume when volume goes above 0%) option**~~ ✓
   - **No playing at 0% volume sub-option**
 - **Custom playlist icons**
 - **Folder browser with search**
