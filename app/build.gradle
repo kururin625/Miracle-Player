@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         applicationId "app.kururin.miracleplayer"
-        versionName "1.0.0"
+        versionName "0.1.0"
         versionCode 1
 
         minSdk min_sdk
