@@ -27,6 +27,19 @@
             app:summary="@string/set_remember_pause_desc"
             app:title="@string/set_remember_pause" />
 
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:key="@string/set_key_volume_pause"
+            app:summary="@string/set_volume_pause_desc"
+            app:title="@string/set_volume_pause" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:dependency="@string/set_key_volume_pause"
+            app:key="@string/set_key_volume_block_play"
+            app:summary="@string/set_volume_block_play_desc"
+            app:title="@string/set_volume_block_play" />
+
     </PreferenceCategory>
 
     <PreferenceCategory android:title="@string/set_replay_gain">

@@ -88,6 +88,7 @@ class ExoPlaybackStateHolder(
     private val restoreScope = CoroutineScope(Dispatchers.IO + saveJob)
     private var currentSaveJob: Job? = null
     private var openAudioEffectSessionId = C.AUDIO_SESSION_ID_UNSET
+    private val volumeGuard = VolumeGuard(context, player)
 
     var sessionOngoing = false
         private set
@@ -99,6 +100,7 @@ class ExoPlaybackStateHolder(
         replayGainProcessor.attach()
         playbackSettings.registerListener(this)
         imageSettings.registerListener(this)
+        volumeGuard.attach()
     }
 
     fun release() {
@@ -109,6 +111,7 @@ class ExoPlaybackStateHolder(
         replayGainProcessor.release()
         imageSettings.unregisterListener(this)
         playbackSettings.unregisterListener(this)
+        volumeGuard.release()
         player.release()
     }
 
