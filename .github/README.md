@@ -144,7 +144,8 @@ License: GPL-3.0 (see [`LICENSE`](../LICENSE)).
 ## 💛 Donations
 
 Before you donate, you should be aware **I am heavily using AI to develop this app**. It is not a vibe-coded project. Rest assured, I manually write and check every line of code I add and remove.
-If you're fine with that and enjoy using Miracle Player, then do i please consider donating!
+
+If you're fine with that and enjoy using Miracle Player, then do please consider donating!
 
 Monero (XMR):
 ```
