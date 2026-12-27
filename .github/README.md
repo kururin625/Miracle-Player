@@ -32,13 +32,26 @@
 - Custom playlist icons
 - Folder browser with search
 - More home screen widgets
+- Automatic wallpaper changing depending on which song, album, or playlist is currently playing
+- Listening stats
 
 <a name="installation"></a>
 
 ## 📲 Installation
 
 <a href="https://github.com/kururin625/Miracle-Player/releases"><img src="https://raw.githubusercontent.com/machiav3lli/oandbackupx/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80"></a> <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/kururin625/Miracle-Player"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="80"></a><br>
-When adding it to Obtainium, **turn on "Include prereleases"**. Miracle Player is still in pre-release, and Obtainium will skip it otherwise. You can turn it off once stable releases are available.
+<details>
+  <summary>For Obtainium Users</summary>
+  
+> When adding it to Obtainium, **turn on "Include prereleases"**. Miracle Player is still in pre-release, and Obtainium will skip it otherwise. You can turn it off once stable releases are available.
+  
+</details>
+<details>
+  <summary>APK verification</summary>
+  
+> To verify you have the correct installation of Miracle Player, use an app like AppVerifier (or a trusted fork like AppVerifier BG) to compare the SHA-256 signing key hash with the .txt file in the releases. You can also get the hash from my [Mastodon].(https://mastodon.social/@kururin/117852353138403610).
+
+</details>
 
 
 There are no plans to release Miracle Player on the Google Play Store.
