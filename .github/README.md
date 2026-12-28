@@ -34,6 +34,7 @@
 - More home screen widgets
 - Automatic wallpaper changing depending on which song, album, or playlist is currently playing
 - Listening stats
+- Bit-perfect USB-DAC support
 
 <a name="installation"></a>
 
