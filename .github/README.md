@@ -10,11 +10,22 @@
 </p>
 
 <p align="center">
+  <a href="#about"><b>About</b></a> ·
   <a href="#features"><b>Features</b></a> ·
   <a href="#installation"><b>Installation</b></a> ·
   <a href="#building"><b>Building</b></a> ·
   <a href="#credits"><b>Credits</b></a>
 </p>
+
+<a name="about"></a>
+
+## 🎶 About
+
+Miracle Player is a music player, based on Auxio, with a couple of added features. I decided to fork Auxio due to it simply just being a music player with nothing much added on top.
+
+## 🖼️ Screenshots
+
+Coming soon.
 
 <a name="features"></a>
 
